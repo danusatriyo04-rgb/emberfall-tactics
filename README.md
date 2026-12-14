@@ -1,5 +1,10 @@
 # Emberfall Tactics
 
+[![make.fun competition](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/danusatriyo04-rgb/emberfall-tactics/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/danusatriyo04-rgb/emberfall-tactics/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+
+
 An original turn-based tactics game in a single static HTML file — no build
 step, no network requests, no external assets. Open `game/index.html` in a
 desktop browser and play offline with keyboard and mouse.
